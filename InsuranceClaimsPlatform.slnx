@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="src/Insurance.Api/Insurance.Api.csproj" />
+  <Project Path="src/Insurance.Application/Insurance.Application.csproj" />
+  <Project Path="src/Insurance.Domain/Insurance.Domain.csproj" />
+  <Project Path="src/Insurance.Infrastructure/Insurance.Infrastructure.csproj" />
+  <Project Path="src/Insurance.Worker/Insurance.Worker.csproj" />
+  <Project Path="tests/Insurance.IntegrationTests/Insurance.IntegrationTests.csproj" />
+  <Project Path="tests/Insurance.UnitTests/Insurance.UnitTests.csproj" />
+</Solution>
